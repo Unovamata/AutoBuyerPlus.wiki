@@ -31,7 +31,8 @@ Please research accurate times before adjusting any option on this interface. **
 
 **For example: [11, 16], the AutoBuyer process will only activate if your local time is greater or equal to 11 AM and if it is less or equal to 16 / 4 PM. If your local time is not within those timeframes, the AutoBuyer process will stop itself.**
 
-**If unsure, leave the default value [0,23] to run the AutoBuyer process anytime you browse a main shop.**
+**For example:**<br>
+From 11:30:00 AM NST To 04:10:55 NST or From 12:00:00 AM NST To 11:00:00 NST.
 
 * **Pause the AutoBuyer in Specific Minute Intervals:** Credits to [chrisli-03](https://github.com/chrisli-03). Specifies the time range for pausing the AutoBuyer process.
 
