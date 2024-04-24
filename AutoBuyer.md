@@ -29,8 +29,6 @@ Please research accurate times before adjusting any option on this interface. **
 
 * **AutoBuyer Refresh Time Window:** Specifies the time range to run the AutoBuyer process. If the AutoBuyer process runs unattended for 24 hours, it will only restock at these specific timeframes. 
 
-**For example: [11, 16], the AutoBuyer process will only activate if your local time is greater or equal to 11 AM and if it is less or equal to 16 / 4 PM. If your local time is not within those timeframes, the AutoBuyer process will stop itself.**
-
 **For example:**<br>
 From 11:30:00 AM NST To 04:10:55 NST or From 12:00:00 AM NST To 11:00:00 NST.
 
