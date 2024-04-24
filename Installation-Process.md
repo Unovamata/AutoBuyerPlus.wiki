@@ -6,7 +6,7 @@
 > **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the extension's times if you lose out on too many items, but use the tool responsibly.
 
 ## Downloading the Files
-- Download the [Latest Version of NeoBuyer+](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/releases) from the releases page and save these files to any location on your computer.
+- Download the [Latest Version of AutoBuyer+](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/releases) from the releases page and save these files to any location on your computer.
 
 <p align="center">
 <img src="https://github.com/Unovamata/AutoBuyerPlus/blob/main/Autobuyer/Wiki/How-to-install/01-Downloading-Extension.gif?raw=true" style="width:0px;"/>
