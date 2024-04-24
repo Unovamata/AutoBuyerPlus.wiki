@@ -1,4 +1,4 @@
-# NeoBuyer+ Restock List Generator
+# AutoBuyer+ Restock List Generator
 
 <br><p align="center">
 <b style="font-size:100px;">🔵🔵🔵 Images, Options, & Descriptions Subject to Change 🔵🔵🔵</b>
@@ -54,7 +54,7 @@
     * **Number of Columns:** 1
     * ![](https://raw.githubusercontent.com/Unovamata/AutoBuyerPlus/main/Autobuyer/Wiki/Restock%20List/02-Restock-List.png) **Show item prices?**
 
-5. Paste all the entries you have copied into the **"JellyNeo's Data"** input field, then click anywhere outside that input field. NeoBuyer+ will automatically process the data and display the results in the **"Resulting Restock List"**.
+5. Paste all the entries you have copied into the **"JellyNeo's Data"** input field, then click anywhere outside that input field. AutoBuyer+ will automatically process the data and display the results in the **"Resulting Restock List"**.
 
 **Note: Inflated items will always go first regardless of profit margin.**<br>
 
