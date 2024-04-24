@@ -48,9 +48,8 @@ Please research “Last Restock Times” to configure the AutoAttic process. Alt
 
 * **AutoAttic Refresh Time Window:** Specifies the time range to run the AutoAttic process. If the AutoAttic process runs unattended for 24 hours, it will only restock at these specific timeframes. 
 
-**For example: [11, 16], the AutoAttic process will only activate if your local time is greater or equal to 11 AM and if it is less or equal to 16 / 4 PM. If your local time is not within those timeframes, the AutoAttic process will stop itself.**
-
-**If unsure, leave the default value [0,23] to run the AutoAttic process anytime you browse a main shop.**
+**For example:**<br>
+From 11:30:00 AM NST To 04:10:55 NST or From 12:00:00 AM NST To 11:00:00 NST.
 
 * **Minimum Refresh Interval:** Minimum time in milliseconds between refreshes if time is within the Attic possible restock window.
 
