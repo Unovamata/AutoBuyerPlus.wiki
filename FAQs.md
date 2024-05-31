@@ -27,6 +27,15 @@
     * If the "NeoBuyer+ Update Required" page is still being shown, restart your computer and click **"Refresh"** when you open your browser.
     * If none of those steps resolved the issue, uninstall the extension and load your latest backup in the **[Export & Load Settings Presets](https://github.com/Unovamata/AutoBuyerPlus/wiki/Export-&-Load-Settings-Presets)** menu.
 
+* To know if this change took effect, pin your extension to your Chromium based browser's toolbar.
+    * **Blue Icon:** AutoBuyer+ is running the latest version available.
+    * **Red Icon:** AutoBuyer+ version is outdated.
+
+<p align="center">
+  <img src="https://github.com/Unovamata/AutoBuyerPlus/assets/91705840/6c1ec7e8-5e6a-4e9a-9ca2-ebd8f60760ce" />
+</p>
+
+
 <br>
 
 # 2. How can I keep my data through installations? My data keeps deleting every time I update the extension.
