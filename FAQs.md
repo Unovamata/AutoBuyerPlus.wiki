@@ -6,9 +6,25 @@
 
 <br>
 
-# 1. How can I update NeoBuyer+ correctly?
+# 1. How can I update AutoBuyer+ correctly?
 
+<p align="center">
+  <img src="https://github.com/Unovamata/AutoBuyerPlus/assets/91705840/d3aecd22-7ef1-4ddb-a139-cd4db56db02d" />
+</p>
 
+* Click in the **"Click Here to Update AutoBuyer+"** text or navigate to the "[Releases](https://github.com/Unovamata/AutoBuyerPlus/releases/latest)" page.
+* Download the newest release of AutoBuyer+.
+* **Do not delete your extension folder or files, replace them, else you will lose all your extension's data. Make sure you backup your data before starting this process.**
+* Read the instructions present in the [Installation Process](https://github.com/Unovamata/AutoBuyerPlus/wiki/Installation-Process) page and return when you have finished the installation of the newest version of the extension.
+<br>
+<p align="center">
+  <img src="https://github.com/Unovamata/AutoBuyerPlus/assets/91705840/7b7e3926-c367-48f9-85c6-e0b3d314b5fe" />
+</p>
+
+* Click the highlighted **"Refresh"** arrow in the **"Extensions"** page in your browser. 
+    * If that did not removed the "NeoBuyer+ Update Required" screen, close your browser and click **"Refresh"** once it reopens.
+    * If the "NeoBuyer+ Update Required" page is still being shown, restart your computer and click **"Refresh"** when you open your browser.
+    * If none of those steps resolved the issue, uninstall the extension and load your latest backup in the **[Export & Load Settings Presets](https://github.com/Unovamata/AutoBuyerPlus/wiki/Export-&-Load-Settings-Presets)** menu.
 
 <br>
 
