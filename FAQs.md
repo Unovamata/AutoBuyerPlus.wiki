@@ -17,8 +17,9 @@
 * **Do not delete your extension folder or files, replace them, else you will lose all your extension's data. Make sure you backup your data before starting this process.**
 * Read the instructions present in the [Installation Process](https://github.com/Unovamata/AutoBuyerPlus/wiki/Installation-Process) page and return when you have finished the installation of the newest version of the extension.
 <br>
+
 <p align="center">
-  <img src="https://github.com/Unovamata/AutoBuyerPlus/assets/91705840/7b7e3926-c367-48f9-85c6-e0b3d314b5fe" />
+  <img src="https://github.com/Unovamata/AutoBuyerPlus/assets/91705840/c0c79fb4-c927-4aa3-94d8-9447482699c4" />
 </p>
 
 * Click the highlighted **"Refresh"** arrow in the **"Extensions"** page in your browser. 
