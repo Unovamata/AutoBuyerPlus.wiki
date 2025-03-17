@@ -35,7 +35,9 @@
 
 ## Restock List Generator Usage Guide
 
-1. Click the **"Shops Directory"** button on the Restock List Generator page to open JellyNeo's Shop Directory.
+This section of the manual will show you how to create your own Restocking Lists. This knowledge is transferable to every page linked in the "Home" tab of the "Restock List Generator" page. As an example, we will show how to correctly dump and convert a list based on JellyNeo's Shop Directory but similar steps take place in other Neopets' item databases.
+
+1. Click the **"JN Shops Directory"** button on the Restock List Generator page to open JellyNeo's Shop Directory.
 
 2. Choose a shop to create a Restock List for. Then, find and click the **"![](https://github.com/Unovamata/AutoBuyerPlus/blob/main/Autobuyer/Wiki/Restock%20List/05-Restock-List.png)"** icon below to the selected shop to browse the possible items stocked in said shop.
 
