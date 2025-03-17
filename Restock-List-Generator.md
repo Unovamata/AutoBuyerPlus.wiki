@@ -36,7 +36,7 @@
 ## Restock List Generator Usage Guide
 
 This section explains how to create your own Restocking Lists. The process applies to all pages linked in the "Home" tab of the "Restock List Generator."
-As an example, we’ll walk through dumping and converting a list from JellyNeo's Shop Directory. While the exact steps may differ across Neopets item databases, the core process remains the same: filtering and extracting data based on specific criteria.
+As an example, we will walk through dumping and converting a list from JellyNeo's Shop Directory. While the exact steps may differ across Neopets item databases, the core process remains the same: filtering and extracting data based on specific criteria.
 
 1. Click the **"JN Shops Directory"** button on the Restock List Generator page to open JellyNeo's Shop Directory.
 
