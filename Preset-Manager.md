@@ -1,4 +1,4 @@
-# AutoBuyer+ Export & Load Settings Presets
+# Preset Manager
 
 <br><p align="center">
 <b style="font-size:100px;">🔵🔵🔵 Images, Options, & Descriptions Subject to Change 🔵🔵🔵</b>
