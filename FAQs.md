@@ -9,7 +9,7 @@
 # 1. How can I update AutoBuyer+ correctly?
 
 <p align="center">
-  <img src="https://github.com/Unovamata/AutoBuyerPlus/assets/91705840/d3aecd22-7ef1-4ddb-a139-cd4db56db02d" />
+  <img src="https://github.com/user-attachments/assets/e5b39316-68c9-406d-aa1a-928f6241fb58" />
 </p>
 
 * Click in the **"Click Here to Update AutoBuyer+"** text or navigate to the "[Releases](https://github.com/Unovamata/AutoBuyerPlus/releases/latest)" page.
@@ -19,7 +19,7 @@
 <br>
 
 <p align="center">
-  <img src="https://github.com/Unovamata/AutoBuyerPlus/assets/91705840/c0c79fb4-c927-4aa3-94d8-9447482699c4" />
+  <img src="https://github.com/user-attachments/assets/5c7e758c-cdd5-485c-ba92-5054f04c6ab4" />
 </p>
 
 * Click the highlighted **"Refresh"** arrow in the **"Extensions"** page in your browser. 
@@ -32,9 +32,8 @@
     * **Red Icon:** AutoBuyer+ version is outdated.
 
 <p align="center">
-  <img src="https://github.com/Unovamata/AutoBuyerPlus/assets/91705840/6c1ec7e8-5e6a-4e9a-9ca2-ebd8f60760ce" />
+  <img src="https://github.com/user-attachments/assets/f966cc4b-7e81-4bc2-b27b-ac0e433480b7" />
 </p>
-
 
 <br>
 
