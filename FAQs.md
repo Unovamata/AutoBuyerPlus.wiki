@@ -21,6 +21,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ba56fb2c-7a1a-489c-a618-5b9876622c6f" />
 </p>
+<br>
 
 * Click the highlighted **"Refresh"** arrow in the **"Extensions"** page in your browser. 
     * If that did not removed the "NeoBuyer+ Update Required" screen, close your browser and click **"Refresh"** once it reopens.
@@ -32,7 +33,7 @@
     * **Red Icon:** AutoBuyer+ version is outdated.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f966cc4b-7e81-4bc2-b27b-ac0e433480b7" />
+  <img src="https://github.com/user-attachments/assets/3c73449c-7479-459f-9b3c-d97af4255148" />
 </p>
 
 <br>
@@ -115,7 +116,7 @@ It is worth noting that this is not a problem that can be resolved, and in fact,
 <br>
 
 # 11. Does the extension support Black Market Boon site event items from the Battleground of the Obelisk?
- No, the extension does not currently support these items. While support for these items may be added in a future update, for now, it's safest to assume that items exclusive to the boon are not yet supported. If you decide to purchase them, the autobuyer will still handle the process as usual, but it cannot initially detect these items for auto-clicking at the moment.
+Technically yes, the logic is within AutoBuyer+ to be able to parse Black Market Boon items. Recently, some users have reported this feature skipping over these items so TNT may have done some changes to the page that does not allow AutoBuyer+ to properly process the purchases of these items. This issue will be fixed promptly, thank you for your patience.
 
 <br>
 
