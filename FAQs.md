@@ -19,7 +19,7 @@
 <br>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5c7e758c-cdd5-485c-ba92-5054f04c6ab4" />
+  <img src="https://github.com/user-attachments/assets/ba56fb2c-7a1a-489c-a618-5b9876622c6f" />
 </p>
 
 * Click the highlighted **"Refresh"** arrow in the **"Extensions"** page in your browser. 
