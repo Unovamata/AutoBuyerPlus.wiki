@@ -1,4 +1,5 @@
 # AutoBuyer+ FAQs
+
 > **Use the tool at your own risk, do not be greedy.** Research legitimate times and adjust settings based on your ping. Lower the extension's times if you lose out on too many items, but use the tool responsibly.
 
 # For questions not listed below:
