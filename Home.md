@@ -38,11 +38,13 @@ Please consider starring the project on its official GitHub page. Your support w
 ## Shop Wizard Managers
 
 * [07. AutoPricer](https://github.com/Unovamata/AutoBuyerPlus/wiki/07.-AutoPricer)
-* [07. AutoPricer](https://github.com/Unovamata/AutoBuyerPlus/wiki/07.-AutoPricer)
+* [08. AutoKQ](https://github.com/Unovamata/AutoBuyerPlus/wiki/08.-AutoKQ)
 
 ## Neopets' Event Managers
-* [Auto Shop Pricer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoPricer)
-* [Auto Kitchen Quest Solver](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoKQ)
+
+* [09. AutoBattledome](https://github.com/Unovamata/AutoBuyerPlus/wiki/09.-AutoBD)
+* [10. AutoDaily](https://github.com/Unovamata/AutoBuyerPlus/wiki/10.-AutoDaily)
+* [11. AutoTVW](https://github.com/Unovamata/AutoBuyerPlus/wiki/11.-AutoTVW)
 
 ## AutoBuyer+ Mail
 * [AutoBuyer+ Mail Inbox](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Mail)
