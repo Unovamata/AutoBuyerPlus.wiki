@@ -44,7 +44,7 @@ To update the extension correctly, you must **replace all the files** inside the
 Be sure to backup your data constantly. AutoBuyer+ has a configuration preset export and import function under the menu represented below. In there, you can store a copy of your save data for later use.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Unovamata/AutoBuyerPlus/main/Autobuyer/Wiki/FAQs/01-faqs.png" />
+  <img src="https://github.com/user-attachments/assets/f00de63b-8417-4e0c-971c-1e493ea3ac1f"/>
 </p>
 
 If you are sharing your configuration preset with someone else or in the internet please, **deactivate the red options to protect your identity** these options are marked for a reason. Head to the [Export & Load Settings Presets Wiki Page](https://github.com/Unovamata/AutoBuyerPlus/wiki/Export-&-Load-Settings-Presets) for more information on how to progress with this system.
