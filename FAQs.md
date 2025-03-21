@@ -95,8 +95,7 @@ Please consider starring the project. Your support would greatly benefit the pro
 <br>
 
 # 8. What causes AutoBuyer+ to stall on the haggling page, resulting in an item being sold out?
- This phenomenon is referred to as "pet lag" and is not specific to AutoBuyer+; it affects all players. Neopets experiences lag after a pet click. To delve deeper into this issue, you can explore relevant discussions on various forums.
-It is worth noting that this is not a problem that can be resolved, and in fact, addressing it would make your auto-buyer usage obvious to TNT.
+ This phenomenon is referred to as "pet lag" and is not specific to AutoBuyer+; it affects all players. Neopets experiences lag after a pet click. To delve deeper into this issue, you can explore relevant discussions on various forums. AutoBuyer+ provides you with certain tools to bypass pet lag but these can put your account in jeopardy, please be mindful of the aggressiveness of your AutoBuyer+ settings.
 
 <br>
 
