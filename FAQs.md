@@ -54,7 +54,7 @@ If you are sharing your configuration preset with someone else or in the interne
 <br>
 
 # 3. How can I report an error I am experiencing while using the extension?
-* Make sure you have logged in to Github.
+* Make sure you have logged in Github.
 * Head to the [Issues](https://github.com/Unovamata/AutoBuyerPlus/issues) page.
 * Click on the green **"New Issue"** button at the right side of the page.
 * Try to replicate the error you are experiencing and create a thorough description of what the error is causing and what is not working correctly.
