@@ -46,18 +46,16 @@ Please consider starring the project on its official GitHub page. Your support w
 * [10. AutoDaily](https://github.com/Unovamata/AutoBuyerPlus/wiki/10.-AutoDaily)
 * [11. AutoTVW](https://github.com/Unovamata/AutoBuyerPlus/wiki/11.-AutoTVW)
 
-## AutoBuyer+ Mail
-* [AutoBuyer+ Mail Inbox](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Mail)
-
 ## AutoBuyer+ Tools
-* [Purchase History](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/History)
-* [Item Database](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Database)
-* [Restock List Generator](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Restock-List-Generator)
+
+* [12. Restock List Generator](https://github.com/Unovamata/AutoBuyerPlus/wiki/12.-Restock-List-Generator)
+* [13. Preset Manager](https://github.com/Unovamata/AutoBuyerPlus/wiki/13.-Preset-Manager)
+
+## AutoBuyer+ Mail
+
+* [14. AutoBuyer+ Mails](https://github.com/Unovamata/AutoBuyerPlus/wiki/14.-AutoBuyer-Mails)
 
 ## AutoBuyer+ Community
 
-* [FAQs](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/FAQs)
-* [Credits](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Credits)
-
-### AutoBuyer+ Export & Load Configuration Presets
-* [Editing Export & Load Settings Presets](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Export-&-Load-Settings-Presets)
+* [FAQs](https://github.com/Unovamata/AutoBuyerPlus/wiki/FAQs)
+* [Credits](https://github.com/Unovamata/AutoBuyerPlus/wiki/Credits)
