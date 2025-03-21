@@ -3,11 +3,11 @@
 </p>
 
 
-# [AutoBuyer+ / Neopets Shop & Attic Autobuyer, Highlighter, & Automator](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked "Neopets Shop & Attic Highlighter & Autobuyer")
+# [AutoBuyer+ / Neopets Shop & Attic Autobuyer, Highlighter, & Automator](https://github.com/Unovamata/AutoBuyerPlus "AutoBuyer+")
 
 Welcome to the AutoBuyer+ user manual. With this guide, you will thoroughly understand how to configure, set up, and specify the settings that adjust to your AutoBuying style.
 
-Importantly, as a developer, I am not responsible for any adverse impacts this extension holds on your account's compliance with TNT's rules. While the extension is silent and mindful of its botting activities, on your first install, you accept a warning regarding the awareness and effects Neopets automation can have on your account. That is the main reason why you are reading this manual in the first place.
+Importantly, as a developer, I am not responsible for any adverse impacts this extension holds on your account's compliance with TNT's rules. While the extension is silent and mindful of its botting activities, on your first install, you accept a warning regarding the awareness and effects Neopets' automation tool can have on your account. That is the main reason why you are reading this manual in the first place.
 
 AutoBuyer+ compromises to protect your account's integrity from recent policy or site changes TNT may push on Neopets. The extension receives constant updates while informing users of the contents of said updates. So, you can rest easy knowing that AutoBuyer+ will not steal your information or credentials while navigating the web.
 
@@ -22,15 +22,25 @@ Please consider starring the project on its official GitHub page. Your support w
 
 # Table of Contents
 
-## Setting AutoBuyer+ Up
-* [How to Install the Extension](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Installation-Process)
-* [How to Navigate the Toolbar](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/Toolbar-Navigation)
+## Prepping AutoBuyer+
+* [00. How to Install the Extension](https://github.com/Unovamata/AutoBuyerPlus/wiki/00.-Installation-Process)
+* [01. Graphical User Interface](https://github.com/Unovamata/AutoBuyerPlus/wiki/01.-Graphical-User-Interface)
 
-## AutoBuyer+ AutoBuyers
-* [Auto Main Shop Buyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoBuyer)
-* [Auto Almost Abandoned Attic Buyer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoAttic)
+## AutoBuyers
+* [02. AutoBuyer+](https://github.com/Unovamata/AutoBuyerPlus/wiki/02.-AutoBuyer-)
+* [03. AutoAttic+](https://github.com/Unovamata/AutoBuyerPlus/wiki/03.-AutoAttic)
 
-## AutoBuyer+ Auto Shop Wizard
+## Inventory Managers
+* [04. AutoSDB](https://github.com/Unovamata/AutoBuyerPlus/wiki/04.-AutoSDB)
+* [05. History](https://github.com/Unovamata/AutoBuyerPlus/wiki/05.-History)
+* [06. Database](https://github.com/Unovamata/AutoBuyerPlus/wiki/06.-Database)
+
+## Shop Wizard Managers
+
+* [07. AutoPricer](https://github.com/Unovamata/AutoBuyerPlus/wiki/07.-AutoPricer)
+* [07. AutoPricer](https://github.com/Unovamata/AutoBuyerPlus/wiki/07.-AutoPricer)
+
+## Neopets' Event Managers
 * [Auto Shop Pricer](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoPricer)
 * [Auto Kitchen Quest Solver](https://github.com/Unovamata/Neopets-Shop-And-Attic-Autobuyer-Cracked/wiki/AutoKQ)
 
