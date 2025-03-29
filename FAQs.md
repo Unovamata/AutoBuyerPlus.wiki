@@ -28,7 +28,7 @@
 * Click the highlighted **"Refresh"** arrow in the **"Extensions"** page in your browser. 
     * If that did not remove the "AutoBuyer+ Update Required" screen, close your browser and click **"Refresh"** once it reopens.
     * If the "AutoBuyer+ Update Required" page is still being shown, restart your computer and click **"Refresh"** when you open your browser.
-    * If none of those steps resolved the issue, uninstall the extension and load your latest backup in the **[Export & Load Settings Presets](https://github.com/Unovamata/AutoBuyerPlus/wiki/Export-&-Load-Settings-Presets)** menu.
+    * If none of those steps resolved the issue, uninstall the extension and load your latest backup in the **[Preset Manager](https://github.com/Unovamata/AutoBuyerPlus/wiki/13.-Preset-Manager)** menu.
 
 * To know if this change took effect, pin your extension to your Chromium based browser's toolbar.
     * **Blue Icon:** AutoBuyer+ is running the latest version available.
