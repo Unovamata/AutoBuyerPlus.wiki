@@ -17,7 +17,7 @@
 * Click in the **"Download Latest Version"** button or navigate to the "[Releases](https://github.com/Unovamata/AutoBuyerPlus/releases/latest)" page.
 * Download and extract the latest release of AutoBuyer+.
 * **Do not delete your extension folder or files, replace them, else you will lose all your extension's data. Make sure you backed up your data before starting this process.**
-* Read the instructions present in the [Installation Process](https://github.com/Unovamata/AutoBuyerPlus/wiki/Installation-Process) page and return when you have finished the installation of the newest version of the extension.
+* Read the instructions present in the [Installation Process](https://github.com/Unovamata/AutoBuyerPlus/wiki/00.-Installation-Process) page and return when you have finished the installation of the newest version of the extension.
 <br>
 
 <p align="center">
