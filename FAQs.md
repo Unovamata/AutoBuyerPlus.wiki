@@ -13,9 +13,10 @@
   <img src="https://github.com/user-attachments/assets/e5b39316-68c9-406d-aa1a-928f6241fb58" />
 </p>
 
-* Click in the **"Click Here to Update AutoBuyer+"** text or navigate to the "[Releases](https://github.com/Unovamata/AutoBuyerPlus/releases/latest)" page.
-* Download the newest release of AutoBuyer+.
-* **Do not delete your extension folder or files, replace them, else you will lose all your extension's data. Make sure you backup your data before starting this process.**
+* Click in the gear with a check icon to download your settings before updating in case anything occurs.
+* Click in the **"Download Latest Version"** button or navigate to the "[Releases](https://github.com/Unovamata/AutoBuyerPlus/releases/latest)" page.
+* Download and extract the latest release of AutoBuyer+.
+* **Do not delete your extension folder or files, replace them, else you will lose all your extension's data. Make sure you backed up your data before starting this process.**
 * Read the instructions present in the [Installation Process](https://github.com/Unovamata/AutoBuyerPlus/wiki/Installation-Process) page and return when you have finished the installation of the newest version of the extension.
 <br>
 
@@ -25,8 +26,8 @@
 <br>
 
 * Click the highlighted **"Refresh"** arrow in the **"Extensions"** page in your browser. 
-    * If that did not removed the "NeoBuyer+ Update Required" screen, close your browser and click **"Refresh"** once it reopens.
-    * If the "NeoBuyer+ Update Required" page is still being shown, restart your computer and click **"Refresh"** when you open your browser.
+    * If that did not remove the "AutoBuyer+ Update Required" screen, close your browser and click **"Refresh"** once it reopens.
+    * If the "AutoBuyer+ Update Required" page is still being shown, restart your computer and click **"Refresh"** when you open your browser.
     * If none of those steps resolved the issue, uninstall the extension and load your latest backup in the **[Export & Load Settings Presets](https://github.com/Unovamata/AutoBuyerPlus/wiki/Export-&-Load-Settings-Presets)** menu.
 
 * To know if this change took effect, pin your extension to your Chromium based browser's toolbar.
