@@ -49,7 +49,7 @@ Be sure to backup your data constantly. AutoBuyer+ has a configuration preset ex
   <img src="https://github.com/user-attachments/assets/f00de63b-8417-4e0c-971c-1e493ea3ac1f"/>
 </p>
 
-If you are sharing your configuration preset with someone else or in the internet please, **deactivate the red options to protect your identity** these options are marked for a reason. Head to the [Export & Load Settings Presets Wiki Page](https://github.com/Unovamata/AutoBuyerPlus/wiki/Export-&-Load-Settings-Presets) for more information on how to progress with this system.
+If you are sharing your configuration preset with someone else or in the internet please, **deactivate the red options to protect your identity** these options are marked for a reason. Head to the **[Preset Manager](https://github.com/Unovamata/AutoBuyerPlus/wiki/13.-Preset-Manager)** for more information on how to progress with this system.
 
 
 <br>
