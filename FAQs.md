@@ -127,3 +127,18 @@ A practical approach is to have one tab open for main shops and another for the 
 A safe approach is to begin with a set of settings and gradually adjust them over time. It is advisable to avoid clicking items within a 50-millisecond timeframe and to refrain from rapid haggling within 100 milliseconds. Actions that closely resemble human behavior are less likely to result in account suspensions.
 
 For human-like actions on the captcha page, you can configure AutoBuyer+ to anywhere between 1000 or 800 milliseconds. Delays below 700 are risky, sometimes this will guarantee obtaining unbuyable items, but it will likely lead to account freezes later down the line. Be careful and do not be greedy, remember about the logs TNT has at their disposal at all times.
+
+
+# 13. Why is Microsoft Defender Detecting AutoBuyer+ as a Trojan? Is this a Virus?
+
+Microsoft Defender has issued a false-positive with the release of AutoBuyer+ 0.8v. On March 29th, a couple of users reported AutoBuyer+ being flagged as a [Trojan:HTML/Obfuse.JSI](https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:HTML/Obfuse.JSI&threatId=-2147117994) virus.
+ **AutoBuyer+ is not a trojan nor a virus, this is an edge case Microsoft Defender never considered.**
+
+Microsoft Defender mistakenly detected AutoBuyer+ because of these 3 reasons:
+
+* **AutoBuyer+ is an automation tool:** Because AutoBuyer+ is sending data to Neopets' servers to automate purchases, this prompted Windows Defender to think that AutoBuyer+ may be sending sensitive data to third-party servers.
+    * **Why is this not the case?** The file flagged as a Trojan is the "AutoHaggler" process file, which coincidentally, it's the only file that sends data in this format to Neopets' servers. This issue has been fixed but there may be some other false-positives later down the line.
+* **AutoBuyer+ was heavily obfuscated after version 0.8v onwards:** TNT could easily deploy systems to detect the extension based on its structure, obfuscating AutoBuyer+ was the only way of protecting our users in the long run.
+* **Microsoft Defender is one of the worst Anti-Viruses out there:** While useful for everyday tasks, for something as process intensive, demanding, and complex as automating/botting, Microsoft Defender will suspect about processes like these without taking into account this is a Chrome Extension.
+    * **Why do you say Microsoft Defender is a bad Anti-Virus? Do you have any proof?** Yes, please check this [Virus Total Scan](https://www.virustotal.com/gui/file/c80004e636ea0ea70f25c6bad6a43f8400e1041f37cbf6c1cb34f15b73e1739d?nocache=1). AutoBuyer+ was tested against 62 Anti-Virus programs, where none of them detected the extension as a threat, **including Microsoft's propietary Anti-Virus.**
+    * **Why would Microsoft Defender Detect AutoBuyer+ as a Trojan?** Because of the reasons mentioned above and AutoBuyer+ takes some control away from the user. Even though it's inoffensive, you have to accept AutoBuyer+ clicks, opens, and manages information inside a contained browser environment.
