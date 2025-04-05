@@ -131,7 +131,7 @@ For human-like actions on the captcha page, you can configure AutoBuyer+ to anyw
 
 # 13. Why is Microsoft Defender Detecting AutoBuyer+ as a Trojan? Is this a Virus?
 
-Microsoft Defender has issued a false-positive with the release of AutoBuyer+ 0.8v. On March 29th, a couple of users reported AutoBuyer+ being flagged as a [Trojan:HTML/Obfuse.JSI](https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:HTML/Obfuse.JSI&threatId=-2147117994) virus.
+Microsoft Defender has issued a false-positive with the release of AutoBuyer+ 0.8v. On March 29th, a couple of users reported AutoBuyer+ being flagged as a [Trojan:HTML/Obfuse.JSI](https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=Trojan:HTML/Obfuse.JSI&threatId=-2147117994)/Trojan:Win32/Wacatac.B!ml virus.
  **AutoBuyer+ is not a trojan nor a virus, this is an edge case Microsoft Defender never considered.**
 
 Microsoft Defender mistakenly detected AutoBuyer+ because of these 3 reasons:
