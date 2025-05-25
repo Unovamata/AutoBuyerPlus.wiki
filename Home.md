@@ -49,7 +49,7 @@ Please consider starring the project on its official GitHub page. Your support w
 ## AutoBuyer+ Tools
 
 * [12. Restock List Generator](https://github.com/Unovamata/AutoBuyerPlus/wiki/12.-Restock-List-Generator)
-* [13. Preset Manager](https://github.com/Unovamata/AutoBuyerPlus/wiki/13.-Preset-Manager)
+* [13. Settings](https://github.com/Unovamata/AutoBuyerPlus/wiki/13.-Settings)
 
 ## AutoBuyer+ Mail
 
